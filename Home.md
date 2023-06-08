@@ -1,1 +1,1 @@
-Welcome to the Kristqn-SS wiki!
+Welcome to the Deivid-SS wiki!
